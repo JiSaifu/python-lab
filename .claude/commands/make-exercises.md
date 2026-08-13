@@ -7,12 +7,12 @@ model: sonnet
 
 ## 目的
 
-`chapter$0/chapter$0.md` の内容に基づいて、その章の理解を確認するための練習問題集 `chapter$0/exercise_ch$0.md` と、その解答集 `chapter$0/answer_book_ch$0.md` を作成する。
+@`chapter$0/chapter$0.md` の内容に基づいて、その章の理解を確認するための練習問題集 `chapter$0/exercise_ch$0.md` と、その解答集 `chapter$0/answer_book_ch$0.md` を作成する。
 
 ## 手順
 
 1. `chapter$0/chapter$0.md` を読み込み、節ごとの内容(ルール、サンプルコード、REPLトランスクリプト)を把握する。
-2. フォーマットのリファレンスとして `chapter2/exercise_ch2.md` と `chapter2/answer_book_ch2.md` を読み込み、構成・問題タイプ・見出しの付け方を確認する(存在する場合)。
+2. フォーマットのリファレンスとして @`chapter2/exercise_ch2.md` と @`chapter2/answer_book_ch2.md` を読み込み、構成・問題タイプ・見出しの付け方を確認する(存在する場合)。
 3. 各節の内容をカバーするように問題を作成する。問題タイプは以下の3種類を使い分ける。
    - **【予測】** — コードを提示し、実行結果を予測させる。
    - **【穴埋め】** — `____` の部分を埋めさせ、指定の結果になるようにする。
